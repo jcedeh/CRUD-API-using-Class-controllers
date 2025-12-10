@@ -2,7 +2,8 @@ import express from 'express';
 import mongoose from 'mongoose';
 import morgan from 'morgan';
 import dotenv from 'dotenv';
-import userRoutes from './routes/userRoutes.js';
+//import userRoutes from './routes/userRoutes.js';
+import userRouteWithClass from './routes/userRouteWithClass.js';
 
 
 //const connectDb = require('./db');
@@ -18,7 +19,7 @@ app.use(express.json());
 app.use(morgan('dev'));
 
 //implement route
-app.use('/api', userRoutes);
+app.use('/api', userRouteWithClass);
 
 
 
